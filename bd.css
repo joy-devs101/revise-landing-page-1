@@ -41,7 +41,7 @@ nav li a:hover {
 
 header {
     /* I learnt new thing about background properties */
-    background: url(../Image/Bangladesh.jfif) center / cover no-repeat;
+    background: url(./Image/Bangladesh.jfif) center / cover no-repeat;
     text-align: center;
     padding: 150px 240px 240px 240px;
     color: rgb(249, 244, 243);
