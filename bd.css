@@ -1,0 +1,74 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(31, 126, 0, 0.429);
+    padding: 20px 40px;
+    /* position: sticky; */
+}
+
+nav h1 {
+    font-size: 40px;
+    color: green;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav li {
+    margin-right: 30px;
+}
+
+nav li a {
+    text-decoration: none;
+    font-size: 22px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.226);
+}
+
+nav li a:hover {
+    color: black;
+    transition: ease-in-out 0.2s;
+}
+
+header {
+    /* I learnt new thing about background properties */
+    background: url(../Image/Bangladesh.jfif) center / cover no-repeat;
+    text-align: center;
+    padding: 150px 240px 240px 240px;
+    color: rgb(249, 244, 243);
+    font-size: 50px;
+    font-weight: 700;
+}
+
+header h2 {
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 126, 21, 0.404);
+}
+
+#btn {
+    padding: 15px 20px;
+    font-size: 25px;
+    background-color: rgba(43, 185, 0, 0.879);
+    color: white;
+    border-radius: 10px;
+    margin-right: 20px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.226);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.226);
+}
+
+#btn:hover {
+    background-color: rgba(218, 165, 32, 0);
+    color: rgb(255, 255, 255);
+    transition: ease-in-out 0.2s;
+}
